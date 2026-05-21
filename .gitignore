@@ -1,0 +1,9 @@
+api-server
+.docker/
+tmp/
+*.log
+.env
+vendor/
+.vscode/
+.idea/
+.DS_Store
